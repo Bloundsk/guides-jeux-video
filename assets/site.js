@@ -342,7 +342,7 @@
       } else if (action === "importer") {
         espace.querySelector("#fichier-import").click();
       } else if (action === "effacer") {
-        if (!window.confirm("Effacer tes favoris et toutes les cases cochées de tous les guides ? Cette action ne peut pas être annulée.")) return;
+        if (!window.confirm("Effacer tes favoris, toutes les cases cochées et les repères trouvés des cartes de tous les guides ? Cette action ne peut pas être annulée.")) return;
         var aSuppr = [];
         for (var j = 0; j < localStorage.length; j++) { var c = localStorage.key(j); if (/^(gjv:|guide-coches:)/.test(c)) aSuppr.push(c); }
         aSuppr.forEach(function (c) { localStorage.removeItem(c); });
